@@ -1,0 +1,22 @@
+# Dependencias
+node_modules/
+
+# Variables de entorno y contraseñas
+.env
+.env.*
+!.env.example
+
+# Archivos temporales
+*.log
+temp/
+
+# Archivos de compilación
+dist/
+build/
+
+# Configuración local
+.vscode/
+
+# Archivos del sistema
+.DS_Store
+Thumbs.db
