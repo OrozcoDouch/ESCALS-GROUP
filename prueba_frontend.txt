@@ -1,0 +1,4 @@
+ESCALS-GROUP
+Primera prueba de desarrollo colaborativo.
+Area: Frontend.
+Estado: Funcionando correctamente.
